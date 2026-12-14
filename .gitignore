@@ -1,0 +1,40 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build / distribution
+*.egg-info/
+dist/
+build/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+secrets/
+*.key
+
+# Logs
+logs/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ERMS specific - keep the living pond
+!data/self_pond.pkl
+data/*.pkl
+data/*.pickle
+
+# Archive / duplicates
+archive/
+erms zip/
+erms_core/erms_core/
